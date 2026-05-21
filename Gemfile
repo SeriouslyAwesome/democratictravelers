@@ -7,11 +7,11 @@ gem 'carrierwave', '~> 3.0'
 gem 'carrierwave-aws', '~> 1.6'
 gem 'devise', '~> 4.9'
 gem 'font-awesome-sass', '~> 6.5'
-gem 'friendly_id', '~> 5.5'
+gem 'friendly_id', '~> 5.7'
 gem 'geocoder', '~> 1.8'
 gem 'gibbon', '~> 3.5'
 gem 'hirefire-resource'
-gem 'jbuilder', '~> 2.11'
+gem 'jbuilder', '~> 2.15'
 gem 'jquery-fileupload-rails'
 gem 'jquery-rails'
 gem 'jquery-ui-rails'
@@ -59,7 +59,7 @@ group :development, :test do
   gem 'pry'
   gem 'rails-controller-testing'
   gem 'rspec-rails', '~> 6.1'
-  gem 'selenium-webdriver', '~> 4.16'
+  gem 'selenium-webdriver', '~> 4.44'
   gem 'shoulda-matchers', '~> 6.0', require: false
   gem 'simplecov', require: false
 end
