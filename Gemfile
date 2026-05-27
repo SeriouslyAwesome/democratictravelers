@@ -3,7 +3,7 @@ ruby '3.2.6'
 
 gem 'bootsnap', require: false
 gem 'bourbon', '~> 7.3'
-gem 'carrierwave', '~> 3.0'
+gem 'carrierwave', '~> 3.1'
 gem 'carrierwave-aws', '~> 1.6'
 gem 'devise', '~> 4.9'
 gem 'font-awesome-sass', '~> 6.5'
